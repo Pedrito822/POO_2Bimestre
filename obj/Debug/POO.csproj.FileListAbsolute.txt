@@ -1,0 +1,13 @@
+C:\Users\pedro\Source\Repos\POO_2Bimestre\obj\Debug\POO.csproj.AssemblyReference.cache
+C:\Users\pedro\Source\Repos\POO_2Bimestre\obj\Debug\POO.Apresentacao.resources
+C:\Users\pedro\Source\Repos\POO_2Bimestre\obj\Debug\POO.csproj.GenerateResource.cache
+C:\Users\pedro\Source\Repos\POO_2Bimestre\obj\Debug\POO.csproj.CoreCompileInputs.cache
+C:\Users\pedro\Source\Repos\POO_2Bimestre\bin\Debug\POO.exe.config
+C:\Users\pedro\Source\Repos\POO_2Bimestre\bin\Debug\POO.exe
+C:\Users\pedro\Source\Repos\POO_2Bimestre\bin\Debug\POO.pdb
+C:\Users\pedro\Source\Repos\POO_2Bimestre\obj\Debug\POO.exe
+C:\Users\pedro\Source\Repos\POO_2Bimestre\obj\Debug\POO.pdb
+C:\Users\pedro\Source\Repos\POO_2Bimestre\obj\Debug\POO.exe.config
+C:\Users\pedro\Source\Repos\POO_2Bimestre\bin\Debug\IMG\Gow.jpg
+C:\Users\pedro\Source\Repos\POO_2Bimestre\bin\Debug\IMG\gta5.jpg
+C:\Users\pedro\Source\Repos\POO_2Bimestre\bin\Debug\IMG\reddead2.jpg
